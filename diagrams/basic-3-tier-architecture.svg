@@ -6,8 +6,8 @@
   </defs>
 
   <rect x="0" y="0" width="1200" height="820" fill="#ffffff"/>
-  <text x="600" y="34" text-anchor="middle" font-size="24" font-weight="700" fill="#212529">Part A - Basic 3-Tier Architecture (Design Target)</text>
-  <text x="600" y="58" text-anchor="middle" font-size="14" fill="#868e96">Region ap-southeast-2 | Single-AZ baseline | Conceptual target - see Evidence Status in README</text>
+  <text x="600" y="34" text-anchor="middle" font-size="24" font-weight="700" fill="#212529">Part A - Basic 3-Tier Architecture (Deployed &amp; Verified)</text>
+  <text x="600" y="58" text-anchor="middle" font-size="14" fill="#868e96">Region ap-southeast-2 | Single-AZ baseline | Built with Terraform, verified end to end, then destroyed</text>
 
   <!-- Internet -->
   <ellipse cx="600" cy="92" rx="70" ry="26" fill="#e7f5ff" stroke="#4dabf7"/>
@@ -45,7 +45,7 @@
 
   <!-- Private db subnet -->
   <rect x="70" y="602" width="1060" height="130" rx="6" fill="#ffe3e3" stroke="#fa5252"/>
-  <text x="90" y="624" font-size="14" font-weight="700" fill="#c92a2a">Private DB Subnet 10.30.3.0/24  (AZ ap-southeast-2a)</text>
+  <text x="90" y="624" font-size="14" font-weight="700" fill="#c92a2a">Private DB Subnets 10.30.3.0/24 (2a) + 10.30.4.0/24 (2c)</text>
   <rect x="470" y="640" width="260" height="76" rx="6" fill="#e6fcf2" stroke="#0ca678"/>
   <text x="600" y="672" text-anchor="middle" font-size="14" font-weight="600" fill="#087f5b">Amazon RDS</text>
   <text x="600" y="694" text-anchor="middle" font-size="12" fill="#495057">Private | not publicly accessible</text>

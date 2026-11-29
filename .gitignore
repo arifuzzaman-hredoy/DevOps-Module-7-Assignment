@@ -13,6 +13,23 @@ Thumbs.db
 .env.*
 credentials
 .aws/
+*.tfvars
+!*.tfvars.example
+
+# Terraform — state and provider cache must never be committed
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform.tfstate.lock.info
+crash.log
+override.tf
+override.tf.json
+
+# Terraform run logs
+apply*.log
+destroy*.log
+plan*.log
 
 # Editor
 .vscode/
